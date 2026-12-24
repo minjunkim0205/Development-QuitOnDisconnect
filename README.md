@@ -20,8 +20,8 @@ Minecraft 26.2 Fabric용 클라이언트 모드입니다.
 
 클라이언트에만 설치합니다. 서버에는 필요 없습니다.
 
-1. Minecraft 26.2용 Fabric Loader(0.20.1 이상)를 설치합니다.
-2. Fabric API와 `QuitOnDisconnect-1.0.0.jar`를 `mods` 폴더에 넣습니다.
+1. Minecraft 26.2용 Fabric Loader(0.19.3 이상)를 설치합니다.
+2. Fabric API와 `QuitOnDisconnect-1.0.1.jar`를 `mods` 폴더에 넣습니다.
 
 ## 빌드 방법
 
