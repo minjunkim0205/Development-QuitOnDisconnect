@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "quit-on-disconnect",
+	"version": "${version}",
+	"name": "Quit On Disconnect",
+	"description": "Replaces the multiplayer Disconnect button with one that quits the game.",
+	"authors": [
+		"Dubu"
+	],
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.dubu.quitondisconnect.QuitOnDisconnectClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
