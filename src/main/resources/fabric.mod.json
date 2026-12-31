@@ -3,7 +3,7 @@
 	"id": "quit-on-disconnect",
 	"version": "${version}",
 	"name": "Quit On Disconnect",
-	"description": "Replaces the multiplayer Disconnect button with one that quits the game.",
+	"description": "Replaces multiplayer buttons that lead back to the menus with one that quits the game.",
 	"authors": [
 		"Dubu"
 	],
